@@ -1,0 +1,31 @@
+package td6.tri;
+
+public class Etudiant {
+
+    private String nom;
+    private double moyenne;
+    private int age;
+
+    public Etudiant(String nom, double moyenne, int age) {
+        this.nom = nom;
+        this.moyenne = moyenne;
+        this.age = age;
+    }
+
+    public String getNom() {
+        return nom;
+    }
+
+    public double getMoyenne() {
+        return moyenne;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    @Override
+    public String toString() {
+        return nom + " | Moyenne: " + moyenne + " | Age: " + age;
+    }
+}
